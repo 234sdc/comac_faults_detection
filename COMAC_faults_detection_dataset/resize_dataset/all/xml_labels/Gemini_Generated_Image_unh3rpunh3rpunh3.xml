@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotation>
+  <folder>D:/faults_detection/COMAC_faults_detection_dataset/images(1)/images</folder>
+  <filename>Gemini_Generated_Image_unh3rpunh3rpunh3.jpg</filename>
+  <path>D:/faults_detection/COMAC_faults_detection_dataset/images(1)/images\Gemini_Generated_Image_unh3rpunh3rpunh3.png</path>
+  <source>
+    <database>Unknown</database>
+  </source>
+  <size>
+    <width>1024</width>
+    <height>1024</height>
+    <depth>3</depth>
+  </size>
+  <segmented>0</segmented>
+  <object>
+    <name>scratch</name>
+    <pose>Unspecified</pose>
+    <truncated>0</truncated>
+    <difficult>0</difficult>
+    <bndbox>
+      <xmin>649</xmin>
+      <ymin>610</ymin>
+      <xmax>955</xmax>
+      <ymax>734</ymax>
+    </bndbox>
+  </object>
+</annotation>
