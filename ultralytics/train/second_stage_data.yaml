@@ -1,0 +1,9 @@
+train: /data/DJB/FXP_dataset/cls_patch/train.txt
+val: /data/DJB/FXP_dataset/cls_patch/val.txt
+
+names:
+  0: Wrinkle_Fold
+  1: Smudge_Stain
+  2: Sewing_Issue
+  3: Damage
+  4: Normal

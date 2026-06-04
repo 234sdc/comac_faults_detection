@@ -1,0 +1,7 @@
+train: /data/DJB/yolo_dataset_pretrainModel/yolo_dataset/images/train  # train images (relative to 'path') 4 images
+val: /data/DJB/yolo_dataset_pretrainModel/yolo_dataset/images/val  # val images (relative to 'path') 4 images
+
+nc: 6
+
+# class names
+names: ["papertape", "plasticbag", "attachment", "strip", "hardware", "alumchips"]

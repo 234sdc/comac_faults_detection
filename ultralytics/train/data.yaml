@@ -1,0 +1,7 @@
+train: /data/DJB/New_FXP_dataset/yolo_dataset/train  # train images (relative to 'path') 4 images
+val: /data/DJB/New_FXP_dataset/yolo_dataset/val  # val images (relative to 'path') 4 images
+
+nc: 4
+
+# class names
+names: ["Wrinkle_Fold", "Smudge_Stain", "Sewing_Issue", "Damage"]

@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotation>
+  <folder>D:/faults_detection/COMAC_faults_detection_dataset/images(1)/images</folder>
+  <filename>f315a3a708655484b73a13980fb76a25.jpg</filename>
+  <path>D:/faults_detection/COMAC_faults_detection_dataset/images(1)/images\f315a3a708655484b73a13980fb76a25.png</path>
+  <source>
+    <database>Unknown</database>
+  </source>
+  <size>
+    <width>1024</width>
+    <height>1024</height>
+    <depth>3</depth>
+  </size>
+  <segmented>0</segmented>
+  <object>
+    <name>scratch</name>
+    <pose>Unspecified</pose>
+    <truncated>0</truncated>
+    <difficult>0</difficult>
+    <bndbox>
+      <xmin>696</xmin>
+      <ymin>548</ymin>
+      <xmax>727</xmax>
+      <ymax>698</ymax>
+    </bndbox>
+  </object>
+  <object>
+    <name>scratch</name>
+    <pose>Unspecified</pose>
+    <truncated>0</truncated>
+    <difficult>0</difficult>
+    <bndbox>
+      <xmin>743</xmin>
+      <ymin>583</ymin>
+      <xmax>805</xmax>
+      <ymax>628</ymax>
+    </bndbox>
+  </object>
+</annotation>

@@ -1,0 +1,7 @@
+train: /data/DJB/COMAC_dataset/train.txt  # train images (relative to 'path') 4 images
+val: /data/DJB/COMAC_dataset/val.txt  # val images (relative to 'path') 4 images
+
+nc: 6
+
+# class names
+names: ['papertape','plasticbag','attachment','strip','hardware','alumchips']

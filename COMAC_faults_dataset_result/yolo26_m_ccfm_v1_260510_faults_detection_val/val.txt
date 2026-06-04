@@ -1,0 +1,15 @@
+(yolov11)DJB@ubuntu:/data/DJB$ python /data/DJB/ultralytics/new_fxp_detect_project/val.py
+Ultralytics 8.4.8 🚀 Python-3.10.19 torch-2.6.0+cu124 CUDA:0 (NVIDIA GeForce RTX 4090, 24083MiB)
+                                                     CUDA:1 (NVIDIA GeForce RTX 4090, 24083MiB)
+                                                     CUDA:2 (NVIDIA GeForce RTX 4090, 24083MiB)
+                                                     CUDA:3 (NVIDIA GeForce RTX 4090, 24083MiB)
+YOLO26m_p2_ccfm_v1 summary (fused): 169 layers, 16,630,008 parameters, 0 gradients, 90.9 GFLOPs
+val: Fast image access ✅ (ping: 0.0±0.0 ms, read: 15.7±10.1 MB/s, size: 183.5 KB)
+val: Scanning /data/DJB/COMAC_faults_detection_dataset/resize_dataset/yolo_dataset/val/labels.cache... 160 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 160/160 14.9Mit/s 0.0s
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 3/3 1.0s/it 3.1s
+                   all        160        201      0.996          1      0.995      0.761
+               scratch         52         87          1          1      0.995      0.737
+                 stain         51         51      0.993          1      0.995      0.786
+               peeling         60         63      0.994          1      0.995       0.76
+Speed: 4.5ms preprocess, 6.9ms inference, 0.0ms loss, 0.5ms postprocess per image
+Results saved to /data/DJB/COMAC_faults_dataset_result/yolo26_m_ccfm_v1_260510_faults_detection_val

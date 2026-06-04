@@ -1,0 +1,7 @@
+train: /data/DJB/COMAC_faults_detection_dataset/resize_dataset/yolo_dataset/train  # train images (relative to 'path') 4 images
+val: /data/DJB/COMAC_faults_detection_dataset/resize_dataset/yolo_dataset/val  # val images (relative to 'path') 4 images
+
+nc: 3
+
+# class names
+names: ['scratch','stain','peeling']

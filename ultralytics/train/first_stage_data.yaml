@@ -1,0 +1,7 @@
+train: /data/DJB/FXP_dataset/all/train/train.txt  # train images (relative to 'path') 4 images
+val: /data/DJB/FXP_dataset/all/val/val.txt  # val images (relative to 'path') 4 images
+
+nc: 1
+
+# class names
+names: ['defect']
