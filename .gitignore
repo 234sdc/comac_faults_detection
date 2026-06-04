@@ -1,3 +1,6 @@
 # 忽略所有 YOLO 训练输出的权重和结果
 **/output/
 *.pt
+
+# 忽略整个存放图片和txt标签的数据集文件夹
+COMAC_faults_detection_dataset/
